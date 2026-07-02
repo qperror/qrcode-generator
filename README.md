@@ -19,25 +19,25 @@ A modern, feature-rich QR code generator built with React ⚛️
 
 ## 📦 Installation
 
-\`\`\`bash
+```bash
 git clone https://github.com/qperror/qrcode-generator.git
 cd qrcraft
 npm install
-\`\`\`
+```
 
 ## 🚀 Usage
 
-\`\`\`bash
+```bash
 npm run dev
-\`\`\`
+```
 
 Then open \`http://localhost:5173\` in your browser.
 
 ## 🏗️ Build for Production
 
-\`\`\`bash
+```bash
 npm run build
-\`\`\`
+```
 
 ## 📄 License
 
